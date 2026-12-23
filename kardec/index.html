@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#041e2e">
+<title>Kardec · Mapas e Histórias</title>
+<meta name="description" content="Uma introdução ilustrada às cinco obras fundamentais de Allan Kardec. Escolha entre um plano de estudo com mapas e uma leitura em sete histórias.">
+<script>
+function oldLink(){if(/^#(?:inicio|mapas|cap|ler|fontes|gloss|pratica|plano|revisar)(?:-|$)/.test(location.hash))location.replace('mapas.html'+location.hash)}
+oldLink();addEventListener('hashchange',oldLink)
+</script>
+<link rel="preload" href="farol.png" as="image">
+<link rel="preload" href="letras/Lora_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Lora;src:url(letras/Lora_400Regular.ttf);font-display:swap}
+@font-face{font-family:Lora;src:url(letras/Lora_400Regular_Italic.ttf);font-style:italic;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;color:#fff9eb;background:#031b2a;font:16px/1.5 Arial,sans-serif;--gold:#ffcf85}
+main{position:relative;isolation:isolate;min-height:100vh;min-height:100dvh;display:grid;align-items:center;padding:4vh 7vw}
+main:before,main:after{content:"";position:absolute;inset:0;z-index:-2}
+main:before{background:url(farol.png) 60% 50% /cover no-repeat}
+main:after{background:linear-gradient(90deg,#021724ce 0%,#031a29b5 35%,#031a2966 50%,transparent 68%);z-index:-1}
+section{max-width:min(49vw,660px)}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--gold);letter-spacing:.17em;font-size:clamp(10px,.9vw,13px);text-transform:uppercase;font-weight:bold}
+.kicker:before{content:'';height:1px;width:34px;background:currentColor}
+h1{font:normal clamp(68px,min(9vw,15vh),155px)/1.02 Lora,Georgia,serif;margin:2.2vh 0 2.6vh;letter-spacing:-.065em}
+p{margin:0;max-width:28em;font:clamp(18px,1.58vw,24px)/1.55 Lora,Georgia,serif;text-wrap:pretty}
+nav{display:grid;gap:13px;margin-top:clamp(25px,5vh,56px);max-width:550px}
+a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:21px;border-radius:17px;padding:clamp(15px,2.3vh,25px) 24px;text-decoration:none;color:inherit;border:1px solid #ffefcd70;background:rgba(7,36,49,.77);backdrop-filter:blur(8px);transition:background .2s,border-color .2s}
+a:is(:hover,:focus-visible){background:#1b4751;border-color:var(--gold)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+svg{width:34px;fill:none;stroke:var(--gold);stroke-width:1.45;stroke-linejoin:round;stroke-linecap:round}
+.go{width:23px;transition:transform .2s}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){a:hover .go{transform:translateX(4px)}}
+strong{display:block;font:normal clamp(23px,2vw,30px)/1.2 Lora,Georgia,serif;letter-spacing:-.025em;margin-bottom:5px}
+.desc{display:block;color:#ebeee9;line-height:1.4;font-size:clamp(14px,1.12vw,17px)}
+@media(max-aspect-ratio:5/4){main:before{background-position:67% center}main{padding-inline:5vw}section{max-width:55vw}a{padding-inline:15px;gap:13px}}
+@media(max-width:730px) and (orientation:portrait),(max-aspect-ratio:4/5){
+main{align-items:end;padding: max(14px,env(safe-area-inset-top)) 6vw max(5dvh,env(safe-area-inset-bottom),18px)}
+main:before{bottom:46%;background-position:77% 50%;background-size:cover}
+main:after{background:linear-gradient(180deg,transparent 20%,#031b2a33 34%,#031b2a 54%)}
+section{max-width:560px;width:100%;margin:auto auto 0}
+.kicker{font-size:clamp(10px,2.6vw,13px);letter-spacing:.13em;text-shadow:0 1px 4px #001d2c}
+h1{font-size:clamp(49px,min(16vw,8.4dvh),90px);margin:1.2dvh 0 1.6dvh}
+p{font-size:clamp(16px,2.05dvh,21px);line-height:1.45}
+nav{margin-top:3.2dvh;gap:11px}
+a{padding:clamp(13px,1.9dvh,22px) 4vw;gap:3.4vw;border-radius:15px}
+svg{width:28px}.go{width:18px}strong{font-size:clamp(21px,2.8dvh,28px);margin-bottom:3px}
+.desc{font-size:clamp(14px,1.65dvh,17px)}
+}
+@media(max-width:730px) and (max-height:735px) and (orientation:portrait){
+main{padding:12px 5vw max(3dvh,env(safe-area-inset-bottom))}
+main:before{bottom:54%}main:after{background:linear-gradient(transparent 19%,#031b2a66 28%,#031b2a 46%)}
+h1{margin:6px 0;font-size:clamp(42px,7.4dvh,56px)}p{font-size:16px}nav{gap:9px;margin-top:2.5dvh}a{padding:11px 13px;gap:11px}.desc{font-size:13px}strong{font-size:21px}
+}
+@media(max-height:590px) and (orientation:landscape){
+main{padding:3vh 5vw}section{max-width:54vw}
+.kicker{font-size:10px}h1{font-size:clamp(38px,12dvh,65px);margin:1.6dvh 0}p{font-size:clamp(14px,3.7dvh,18px);line-height:1.36}
+nav{margin-top:3dvh;gap:8px}a{padding:2.1dvh 13px;gap:12px;border-radius:13px}strong{font-size:clamp(18px,5dvh,23px);margin-bottom:2px}.desc{font-size:13px}svg{width:25px}.go{width:18px}
+}
+@media(min-aspect-ratio:21/10){main:before{background-size:auto 100%;background-position:right center;mask-image:linear-gradient(90deg,transparent calc(100% - 175vh),black 60%)}}
+@media(max-height:620px) and (orientation:portrait){main:before{bottom:62%}main:after{background:linear-gradient(transparent 20%,#031b2a66 26%,#031b2a 38%)}}
+@media(max-height:355px) and (orientation:landscape){main{padding-block:1.8dvh}nav{margin-top:2dvh}a{padding-block:1.6dvh}}
+</style>
+</head>
+<body><a style="position:absolute;z-index:5;top:10px;left:5vw;display:block;background:#031b2aeb;color:white;padding:10px 16px;font-size:14px" href="../">← Acervo em Mapas</a>
+<main style="padding-top:max(64px,4vh)">
+<section aria-labelledby="titulo">
+<div class="kicker">Uma introdução ao Espiritismo</div>
+<h1 id="titulo">Kardec</h1>
+<p>Conheça as cinco obras fundamentais de Allan Kardec neste guia ilustrado. Você pode trocar de trilha quando quiser.</p>
+<nav aria-label="Escolha por onde começar">
+<a href="mapas.html">
+<svg aria-hidden="true" viewBox="0 0 32 32"><path d="m3 7 9-4 8 4 9-4v22l-9 4-8-4-9 4zM12 3v22m8-18v22"/></svg>
+<span><strong>Mapas</strong><span class="desc">Siga um plano de 30 dias com 200 mapas e casos práticos.</span></span>
+<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+</a>
+<a href="historias.html">
+<svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 8C12 5 8 4 2 5v20c6-1 10 0 14 3 4-3 8-4 14-3V5c-6-1-10 0-14 3v20"/></svg>
+<span><strong>Histórias</strong><span class="desc">Leia sete histórias e reflita sobre situações do dia a dia.</span></span>
+<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+</a>
+</nav>
+</section>
+</main>
+</body></html>
