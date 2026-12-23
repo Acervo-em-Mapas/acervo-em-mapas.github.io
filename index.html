@@ -2,87 +2,92 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#061a25">
-<meta name="description" content="Explore o Espiritismo e as tradições de matrizes africanas no Brasil em dois guias ilustrados com mapas, histórias e perguntas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ea">
+<meta name="description" content="Guias ilustrados para estudar religiões e tradições culturais no seu ritmo, com histórias, mapas e perguntas para refletir.">
 <title>Acervo em Mapas · Guias ilustrados</title>
-<link rel="preload" as="image" href="horizonte.png">
+<link rel="preload" href="gravuras.png" as="image">
 <style>
 @font-face{font-family:Lora;src:url(kardec/letras/Lora_400Regular.ttf);font-display:swap}
 @font-face{font-family:Lora;src:url(kardec/letras/Lora_400Regular_Italic.ttf);font-style:italic;font-display:swap}
 @font-face{font-family:Inter;src:url(matrizes/Inter_400Regular.ttf);font-display:swap}
-:root{--ink:#061a25;--gold:#ffd690;--paper:#fff8e9;--line:#efc88266;--round:24px;--gutter:clamp(18px,3vw,38px)}
+@font-face{font-family:Inter;src:url(matrizes/Inter_700Bold.ttf);font-weight:700;font-display:swap}
+:root{--paper:#f6f3ea;--ink:#222521;--secondary:#494b45;--rule:#d8d4c8;--card:#fffcf5;--gap:clamp(20px,2.4vw,36px);--inset:clamp(22px,2.5vw,36px)}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 50% 30%,#113443 0%,transparent 69%),var(--ink);color:var(--paper);font:16px/1.5 Inter,Arial,sans-serif}
-main{width:min(91%,1110px,calc(100svh + 220px));margin:auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(26px,4svh,60px) 0;gap:clamp(24px,4svh,48px)}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 Inter,Arial,sans-serif}
+main{max-width:1160px;width:90%;margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:clamp(26px,4.8svh,60px);padding:clamp(28px,5svh,70px) 0}
 header{text-align:center}
-.mark{display:flex;align-items:center;justify-content:center;gap:15px;color:var(--gold)}
-.mark:before,.mark:after{content:"";width:78px;height:1px;background:linear-gradient(90deg,transparent,var(--line))}
-.mark:after{transform:rotate(180deg)}
-.mark svg{width:52px;height:auto}
+.brand{display:flex;align-items:center;justify-content:center;gap:18px}
+.brand:before,.brand:after{content:"";width:68px;height:1px;background:#b7b3a7}
+.brand svg{width:64px}
 h1,h2,p{margin:0}
-h1,h2{font:400 clamp(52px,min(6.8vw,9svh),94px)/1.12 Lora,Georgia,serif;letter-spacing:-.055em}
-h1{margin:8px 0 12px}
-i{color:var(--gold)}
-header p{color:#d2dfe0;font-size:clamp(15px,1.25vw,18px);text-wrap:balance}
-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,26px)}
-a{color:inherit;text-decoration:none;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:end;padding:var(--gutter);min-height:clamp(430px,66svh,640px);background:#031521;border-radius:var(--round);box-shadow:0 14px 44px #0003;transition:transform .35s ease}
-a:before,a:after{position:absolute;content:"";inset:0;z-index:-1}
-a:before{background:url(horizonte.png) left 17%/200% auto no-repeat;transition:transform .8s ease}
-a:last-child:before{background-position:right 17%}
-a:after{border-radius:inherit;border:1px solid var(--line);background:linear-gradient(0deg,#021420 0%,#021420f2 15%,#021420bb 31%,transparent 54%);transition:border-color .25s}
-.copy{width:100%;position:relative}.copy:before{content:"";position:absolute;inset:-76px -55px -60px;z-index:-1;background:linear-gradient(transparent,#021420aa 75px,#02142088 130px,transparent)}
-small{display:flex;align-items:center;gap:12px;font:400 11px/1.4 Inter,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
-small:after{content:"";height:1px;background:var(--line);width:40px}
-h2{font-size:clamp(34px,3.65vw,51px);margin:9px 0 11px}
-.copy p{min-height:3.1em;color:#edefec;max-width:43ch;text-wrap:pretty;font-size:clamp(15px,1.2vw,17px);line-height:1.55}
-.enter{margin-top:clamp(18px,3.2svh,32px);display:flex;gap:14px;align-items:center;color:var(--gold);font-size:15px}
-.enter:before{content:"";order:1;flex:1;height:1px;background:var(--line)}
-.enter svg{order:2;width:42px;height:42px;padding:10px;border:1px solid #edca8877;border-radius:50%;transition:background .25s,color .25s}
-a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
-a:is(:focus-visible,:hover):after{border-color:var(--gold)}
-a:is(:focus-visible,:hover) .enter svg{background:var(--gold);color:var(--ink)}
-@media(hover:hover){a:hover{transform:translateY(-4px)}a:hover:before{transform:scale(1.035)}}
-@media(min-width:761px) and (max-height:790px){
-main{gap:22px;padding:22px 0}h1{font-size:clamp(44px,8svh,62px);margin:5px 0 8px}.mark svg{width:42px}
-a{padding:24px 30px;min-height:clamp(402px,calc(100svh - 222px),580px)}
-h2{font-size:36px}.copy p{font-size:15px}.enter{margin-top:14px}.enter svg{width:36px;height:36px;padding:8px}
-}
-@media(min-width:761px) and (max-width:990px){a{min-height:440px;padding:22px}h2{font-size:32px}.copy p{min-height:4.65em}}
+h1,h2{font:400 clamp(50px,min(7.2vw,9.5svh),96px)/1.12 Lora,Georgia,serif;letter-spacing:-.063em}
+h1{margin:10px 0 14px}
+header p{font-size:clamp(16px,1.32vw,19px);color:var(--secondary);text-wrap:balance}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+nav:has(a:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
+a{color:inherit;text-decoration:none;background:var(--card);display:flex;flex-direction:column;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px #30241020,0 8px 22px -12px #49381726;transition:box-shadow .25s,transform .25s;--accent:#303533}
+.kardec{--accent:#12478c;--art:url(gravuras.png);--position:top}
+.matrizes{--accent:#912d20;--art:url(gravuras.png);--position:bottom}
+.cover{aspect-ratio:2.025;overflow:hidden;background:var(--accent)}
+.cover:before{content:"";display:block;height:100%;background:var(--art) center var(--position,center) /cover no-repeat;transition:transform .55s ease}
+.copy{display:flex;flex-direction:column;flex:1;padding:calc(var(--inset)*.82) var(--inset) calc(var(--inset)*.75)}
+small{display:flex;align-items:center;gap:12px;color:var(--accent);font:700 11px/1.5 Inter,Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+small span{display:inline-flex;align-items:center;gap:12px}
+small span:after{content:"";width:30px;height:1px;background:currentColor;opacity:.65}
+h2{font-size:clamp(34px,3.6vw,51px);margin:10px 0 12px;letter-spacing:-.05em}
+.copy p{max-width:47ch;color:var(--secondary);text-wrap:pretty;line-height:1.55;margin-bottom:24px}
+.enter{display:flex;align-items:center;justify-content:space-between;margin-top:auto;border-top:1px solid var(--rule);padding-top:16px;color:var(--accent);font-size:15px;font-weight:700}
+.enter svg{width:39px;height:39px;border:1px solid currentColor;padding:9px;border-radius:50%;transition:background .25s,color .25s}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+a:is(:hover,:focus-visible) .enter svg{background:var(--accent);color:white;border-color:var(--accent)}
+@media(hover:hover){a:hover{box-shadow:0 0 0 1px #30241026,0 16px 28px -12px #49381738;transform:translateY(-4px)}a:hover .cover:before{transform:scale(1.035)}}
+@media(min-width:761px) and (max-height:800px){
+main{max-width:1040px;gap:26px;padding:24px 0;--inset:24px}
+.brand svg{width:48px}h1{font-size:60px;margin:6px 0 8px}h2{font-size:38px;margin:6px 0 8px}
+.copy p{font-size:15px;margin-bottom:16px}.enter{padding-top:12px}.enter svg{width:34px;height:34px;padding:7px}}
+nav:has(a:nth-child(3)) h2{font-size:clamp(28px,2.6vw,38px)}
+nav:has(a:nth-child(3)) .copy{--inset:22px}
+@media(max-width:1060px){nav:has(a:nth-child(3)){grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
-main{width:min(91%,480px);padding:26px 0 32px;gap:22px;justify-content:flex-start}
-.mark svg{width:40px}h1{font-size:clamp(35px,10.1vw,52px);margin:6px 0 10px}
-header p{font-size:14px;max-width:38ch;margin:auto}nav{grid-template-columns:1fr}
-a{--round:20px;padding:22px;min-height:clamp(345px,100vw,465px)}
-a:after{background:linear-gradient(0deg,#021420 0%,#021420f5 20%,#021420ce 38%,transparent 62%)}
-small{font-size:10px}h2{font-size:clamp(28px,8.4vw,39px);margin:6px 0 8px}.copy p{font-size:14px;line-height:1.5}.enter{margin-top:14px;font-size:14px}.enter svg{width:34px;height:34px;padding:7px}
-}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;transform:none!important}.mark:after{transform:rotate(180deg)!important}}
-@media(max-width:375px){small:after{display:none}}
+main{max-width:530px;width:90%;padding:28px 0 36px;gap:24px;--inset:20px}
+.brand svg{width:48px}.brand:before,.brand:after{width:42px}
+h1{font-size:clamp(34px,10.4vw,54px);margin:8px 0 10px}header p{font-size:15px;max-width:40ch;margin:auto}
+nav,nav:has(a:nth-child(3)){grid-template-columns:1fr}
+small{font-size:10px;gap:8px;letter-spacing:.1em}small span{gap:8px}small span:after{width:20px}
+h2,nav:has(a:nth-child(3)) h2{font-size:clamp(28px,8.2vw,38px);margin:7px 0 8px}
+.copy p{font-size:15px;margin-bottom:16px}.enter{font-size:14px;padding-top:12px}.enter svg{width:34px;height:34px;padding:7px}
+a{border-radius:16px}}
+@media(prefers-reduced-motion:reduce){*,*:before{transition:none!important;transform:none!important}}
 </style>
 </head>
 <body>
 <main>
 <header>
-<div class="mark" aria-hidden="true">
-<svg viewBox="0 0 58 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M29 39Q20 31 2 32V13L7 14M29 39Q38 31 56 32V13L51 14M29 37Q23 28 8 27V8Q16 9 21 13M29 37Q35 28 50 27V8Q43 9 37 13M29 37V23"/><path fill="currentColor" stroke="none" d="M29 0Q30 11 39 12Q30 13 29 24Q28 13 19 12Q28 11 29 0"/></svg>
+<div class="brand" aria-hidden="true">
+<svg viewBox="0 0 76 50"><path fill="#21548c" d="M1 14q20 2 35 28Q20 33 1 34Z"/><path fill="#408775" d="M12 4q21 8 24 35Q27 21 12 13Z"/><path fill="#ce4928" d="M75 14Q55 16 40 42q16-9 35-8Z"/><path fill="#e59722" d="M64 4Q43 12 40 39q9-18 24-26Z"/><path fill="none" stroke="currentColor" stroke-width="2.5" d="M1 39q20-1 37 8 17-9 37-8"/></svg>
 </div>
 <h1>Acervo <i>em Mapas</i></h1>
-<p>Escolha um guia e explore crenças e tradições por meio de histórias e imagens.</p>
+<p>Escolha um guia ilustrado para conhecer diferentes religiões e tradições culturais.</p>
 </header>
 <nav aria-label="Guias ilustrados">
-<a href="kardec/" aria-labelledby="k" aria-describedby="kd">
-<div class="copy"><small>Guia 01 · Espiritismo</small>
+<a class="kardec" href="kardec/" aria-labelledby="k" aria-describedby="kd">
+<div class="cover" aria-hidden="true"></div>
+<div class="copy">
+<small><span>Guia 01</span> Espiritismo</small>
 <h2 id="k">Allan Kardec</h2>
-<p id="kd">Explore as cinco obras de Kardec em 200 mapas ou sete histórias do cotidiano.</p>
-<div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div></div>
-</a>
-<a href="matrizes/" aria-labelledby="m" aria-describedby="md">
-<div class="copy"><small>Guia 02 · Cultura e religião</small>
+<p id="kd">Explore as cinco obras de Kardec em 200 mapas ou comece por sete histórias inspiradas no cotidiano.</p>
+<div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+</div></a>
+<a class="matrizes" href="matrizes/" aria-labelledby="m" aria-describedby="md">
+<div class="cover" aria-hidden="true"></div>
+<div class="copy">
+<small><span>Guia 02</span> Cultura e religião</small>
 <h2 id="m">Matrizes africanas</h2>
-<p id="md">Conheça os orixás e as tradições afro-brasileiras em 100 leituras ilustradas.</p>
-<div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div></div>
-</a>
+<p id="md">Conheça os orixás, os ritos e os lugares que guardam a memória das tradições afro-brasileiras em 100 leituras.</p>
+<div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+</div></a>
 </nav>
 </main>
-</body></html>
+</body>
+</html>
