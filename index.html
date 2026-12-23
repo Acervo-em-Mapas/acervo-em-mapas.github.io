@@ -1,15 +1,88 @@
 <!doctype html>
-<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061a25">
+<meta name="description" content="Explore o Espiritismo e as tradições de matrizes africanas no Brasil em dois guias ilustrados com mapas, histórias e perguntas.">
 <title>Acervo em Mapas · Guias ilustrados</title>
-<meta name="description" content="Guias ilustrados para explorar as obras de Allan Kardec e conhecer tradições de matrizes africanas no Brasil.">
+<link rel="preload" as="image" href="horizonte.png">
 <style>
-@font-face{font-family:Lora;src:url(kardec/letras/Lora_400Regular.ttf)}@font-face{font-family:Lora;font-style:italic;src:url(kardec/letras/Lora_400Regular_Italic.ttf)}
-@font-face{font-family:Inter;src:url(matrizes/Inter_400Regular.ttf)}
-*{box-sizing:border-box}body{margin:auto;padding:0 5vw 28px;max-width:1370px;background:#f9f6ed;color:#1d332f;font:16px/1.55 Inter,sans-serif}header,footer,b{display:flex;align-items:center;justify-content:space-between}header,footer,small{letter-spacing:.16em;text-transform:uppercase;font-size:11px}header{padding:22px 0;border-bottom:1px solid #b5b7a9}svg{width:54px}h1,h2{font:400 clamp(40px,6.5vw,94px)/1.1 Lora,serif;letter-spacing:-.055em;margin:0}i{color:#9b402a}section{display:flex;align-items:center;justify-content:space-between;gap:25px;margin:5vh 0}section p{max-width:33ch;margin:0}nav{display:grid;grid-template-columns:1fr 1fr;gap:2.2vw}a{color:inherit;text-decoration:none;display:flex;flex-direction:column}figure{margin:0 0 22px;overflow:hidden;border-radius:5px}img{width:100%;height:clamp(215px,32vh,420px);object-fit:cover;display:block;transition:transform .45s}a:hover img{transform:scale(1.04)}a:focus-visible{outline:3px solid #994129;outline-offset:6px}small{color:#944027}h2{font-size:clamp(29px,3vw,46px);margin:10px 0}a p{margin:0 0 22px;max-width:49ch}b{border-top:1px solid #b5b7a9;margin-top:auto;padding:12px 0;font-weight:400}span{font-size:22px}a:hover b{color:#944027}footer{margin-top:34px;color:#56635d}@media(max-width:800px){section{display:block;margin:28px 0}section p{margin-top:14px;max-width:50ch}nav{gap:34px;grid-template-columns:1fr}img{height:auto;aspect-ratio:1.78}header{padding:14px 0}body{font-size:15px}figure{margin-bottom:14px}}@media(prefers-reduced-motion:reduce){a:hover img{transform:none}}
+@font-face{font-family:Lora;src:url(kardec/letras/Lora_400Regular.ttf);font-display:swap}
+@font-face{font-family:Lora;src:url(kardec/letras/Lora_400Regular_Italic.ttf);font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(matrizes/Inter_400Regular.ttf);font-display:swap}
+:root{--ink:#061a25;--gold:#ffd690;--paper:#fff8e9;--line:#efc88266;--round:24px;--gutter:clamp(18px,3vw,38px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#113443 0%,transparent 69%),var(--ink);color:var(--paper);font:16px/1.5 Inter,Arial,sans-serif}
+main{width:min(91%,1110px,calc(100svh + 220px));margin:auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(26px,4svh,60px) 0;gap:clamp(24px,4svh,48px)}
+header{text-align:center}
+.mark{display:flex;align-items:center;justify-content:center;gap:15px;color:var(--gold)}
+.mark:before,.mark:after{content:"";width:78px;height:1px;background:linear-gradient(90deg,transparent,var(--line))}
+.mark:after{transform:rotate(180deg)}
+.mark svg{width:52px;height:auto}
+h1,h2,p{margin:0}
+h1,h2{font:400 clamp(52px,min(6.8vw,9svh),94px)/1.12 Lora,Georgia,serif;letter-spacing:-.055em}
+h1{margin:8px 0 12px}
+i{color:var(--gold)}
+header p{color:#d2dfe0;font-size:clamp(15px,1.25vw,18px);text-wrap:balance}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,26px)}
+a{color:inherit;text-decoration:none;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:end;padding:var(--gutter);min-height:clamp(430px,66svh,640px);background:#031521;border-radius:var(--round);box-shadow:0 14px 44px #0003;transition:transform .35s ease}
+a:before,a:after{position:absolute;content:"";inset:0;z-index:-1}
+a:before{background:url(horizonte.png) left 17%/200% auto no-repeat;transition:transform .8s ease}
+a:last-child:before{background-position:right 17%}
+a:after{border-radius:inherit;border:1px solid var(--line);background:linear-gradient(0deg,#021420 0%,#021420f2 15%,#021420bb 31%,transparent 54%);transition:border-color .25s}
+.copy{width:100%;position:relative}.copy:before{content:"";position:absolute;inset:-76px -55px -60px;z-index:-1;background:linear-gradient(transparent,#021420aa 75px,#02142088 130px,transparent)}
+small{display:flex;align-items:center;gap:12px;font:400 11px/1.4 Inter,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+small:after{content:"";height:1px;background:var(--line);width:40px}
+h2{font-size:clamp(34px,3.65vw,51px);margin:9px 0 11px}
+.copy p{min-height:3.1em;color:#edefec;max-width:43ch;text-wrap:pretty;font-size:clamp(15px,1.2vw,17px);line-height:1.55}
+.enter{margin-top:clamp(18px,3.2svh,32px);display:flex;gap:14px;align-items:center;color:var(--gold);font-size:15px}
+.enter:before{content:"";order:1;flex:1;height:1px;background:var(--line)}
+.enter svg{order:2;width:42px;height:42px;padding:10px;border:1px solid #edca8877;border-radius:50%;transition:background .25s,color .25s}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+a:is(:focus-visible,:hover):after{border-color:var(--gold)}
+a:is(:focus-visible,:hover) .enter svg{background:var(--gold);color:var(--ink)}
+@media(hover:hover){a:hover{transform:translateY(-4px)}a:hover:before{transform:scale(1.035)}}
+@media(min-width:761px) and (max-height:790px){
+main{gap:22px;padding:22px 0}h1{font-size:clamp(44px,8svh,62px);margin:5px 0 8px}.mark svg{width:42px}
+a{padding:24px 30px;min-height:clamp(402px,calc(100svh - 222px),580px)}
+h2{font-size:36px}.copy p{font-size:15px}.enter{margin-top:14px}.enter svg{width:36px;height:36px;padding:8px}
+}
+@media(min-width:761px) and (max-width:990px){a{min-height:440px;padding:22px}h2{font-size:32px}.copy p{min-height:4.65em}}
+@media(max-width:760px){
+main{width:min(91%,480px);padding:26px 0 32px;gap:22px;justify-content:flex-start}
+.mark svg{width:40px}h1{font-size:clamp(35px,10.1vw,52px);margin:6px 0 10px}
+header p{font-size:14px;max-width:38ch;margin:auto}nav{grid-template-columns:1fr}
+a{--round:20px;padding:22px;min-height:clamp(345px,100vw,465px)}
+a:after{background:linear-gradient(0deg,#021420 0%,#021420f5 20%,#021420ce 38%,transparent 62%)}
+small{font-size:10px}h2{font-size:clamp(28px,8.4vw,39px);margin:6px 0 8px}.copy p{font-size:14px;line-height:1.5}.enter{margin-top:14px;font-size:14px}.enter svg{width:34px;height:34px;padding:7px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;transform:none!important}.mark:after{transform:rotate(180deg)!important}}
+@media(max-width:375px){small:after{display:none}}
 </style>
-<header><svg viewBox="0 0 60 36" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6Q17 3 30 13Q43 3 58 6V29Q42 26 30 34Q18 26 2 29ZM30 13V34M8 13Q16 12 24 17M8 20Q16 19 24 24M36 17Q44 12 52 13M36 24Q44 19 52 20"/></svg> Coleção de guias ilustrados</header>
-<main><section><h1>Acervo <i>em Mapas</i></h1><p>Explore crenças e tradições por meio de histórias, imagens e perguntas. Escolha um guia para começar.</p></section>
-<nav aria-label="Guias">
-<a href="kardec/"><figure><img src="kardec/farol.png" alt=""></figure><small>01 &nbsp; / &nbsp; Espiritismo</small><h2>Allan Kardec</h2><p>Percorra cinco obras em 200 mapas ou comece por sete histórias que aproximam os conceitos da vida cotidiana.</p><b>Escolher uma trilha <span>→</span></b></a>
-<a href="matrizes/"><figure><img src="matrizes/art/1.jpg" alt=""></figure><small>02 &nbsp; / &nbsp; Cultura e religião</small><h2>Matrizes africanas</h2><p>O que cabe num bolinho de acarajé? Essa pergunta abre 100 leituras sobre memória, orixás e tradições afro-brasileiras.</p><b>Explorar o atlas <span>→</span></b></a>
-</nav></main><footer>Acervo em Mapas · Leitura livre</footer></html>
+</head>
+<body>
+<main>
+<header>
+<div class="mark" aria-hidden="true">
+<svg viewBox="0 0 58 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M29 39Q20 31 2 32V13L7 14M29 39Q38 31 56 32V13L51 14M29 37Q23 28 8 27V8Q16 9 21 13M29 37Q35 28 50 27V8Q43 9 37 13M29 37V23"/><path fill="currentColor" stroke="none" d="M29 0Q30 11 39 12Q30 13 29 24Q28 13 19 12Q28 11 29 0"/></svg>
+</div>
+<h1>Acervo <i>em Mapas</i></h1>
+<p>Escolha um guia e explore crenças e tradições por meio de histórias e imagens.</p>
+</header>
+<nav aria-label="Guias ilustrados">
+<a href="kardec/" aria-labelledby="k" aria-describedby="kd">
+<div class="copy"><small>Guia 01 · Espiritismo</small>
+<h2 id="k">Allan Kardec</h2>
+<p id="kd">Explore as cinco obras de Kardec em 200 mapas ou sete histórias do cotidiano.</p>
+<div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div></div>
+</a>
+<a href="matrizes/" aria-labelledby="m" aria-describedby="md">
+<div class="copy"><small>Guia 02 · Cultura e religião</small>
+<h2 id="m">Matrizes africanas</h2>
+<p id="md">Conheça os orixás e as tradições afro-brasileiras em 100 leituras ilustradas.</p>
+<div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div></div>
+</a>
+</nav>
+</main>
+</body></html>
