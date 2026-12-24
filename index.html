@@ -29,6 +29,8 @@ nav:has(a:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
 a{color:inherit;text-decoration:none;background:var(--card);display:flex;flex-direction:column;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px #30241020,0 8px 22px -12px #49381726;transition:box-shadow .25s,transform .25s;--accent:#303533}
 .kardec{--accent:#12478c;--art:url(gravuras.png);--position:top}
 .matrizes{--accent:#912d20;--art:url(gravuras.png);--position:bottom}
+.budismo{--accent:#215347;--art:url(budismo/18.webp);--position:57%}
+.budismo .cover{background:#e3d6b5}
 .cover{aspect-ratio:2.025;overflow:hidden;background:var(--accent)}
 .cover:before{content:"";display:block;height:100%;background:var(--art) center var(--position,center) /cover no-repeat;transition:transform .55s ease}
 .copy{display:flex;flex-direction:column;flex:1;padding:calc(var(--inset)*.82) var(--inset) calc(var(--inset)*.75)}
@@ -85,6 +87,14 @@ a{border-radius:16px}}
 <small><span>Guia 02</span> Cultura e religião</small>
 <h2 id="m">Matrizes africanas</h2>
 <p id="md">Conheça os orixás, os ritos e os lugares que guardam a memória das tradições afro-brasileiras em 100 leituras.</p>
+<div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+</div></a>
+<a class="budismo" href="budismo/" aria-labelledby="b" aria-describedby="bd">
+<div class="cover" aria-hidden="true"></div>
+<div class="copy">
+<small><span>Guia 03</span> Budismo</small>
+<h2 id="b">Caminhos do despertar</h2>
+<p id="bd">Descubra a história de Buda, os símbolos e as práticas budistas em 154 leituras ilustradas.</p>
 <div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
 </div></a>
 </nav>
