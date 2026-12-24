@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#041e2e">
-<title>Espiritismo · Acervo em Mapas</title>
+<title>Espiritismo · Acervo em Mapas</title><link rel="stylesheet" href="../acervo.css?v=8"><script src="../acervo.js?v=8"></script>
 <meta name="description" content="Uma introdução ilustrada às cinco obras fundamentais de Allan Kardec. Escolha entre um plano de estudo com mapas e uma leitura em sete histórias.">
 <script>
 function oldLink(){if(/^#(?:inicio|mapas|cap|ler|fontes|gloss|pratica|plano|revisar)(?:-|$)/.test(location.hash))location.replace('mapas.html'+location.hash)}
@@ -81,7 +81,9 @@ h1#titulo{font-size:clamp(40px,min(8vw,14vh),130px)}@media(max-width:760px){h1#t
 <span><strong>Histórias</strong><span class="desc">Leia sete histórias de ficção e veja como cada uma se liga às ideias de Kardec.</span></span>
 <svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
 </a>
-</nav><footer style="margin-top:20px;color:#fff9eb;font:14px/1.5 Arial,sans-serif"><span class="credit">Idealizador · <b>João Paulo Gonçalves Coelho</b></span></footer>
+</nav><div id="recent-k"></div><script>
+const k=Acervo.recent().find(x=>x.id==='kardec');if(k){const a=document.createElement('a');a.href='../'+k.route;a.textContent='Continuar · '+k.title;a.style.cssText='display:inline-flex;max-width:100%;padding:10px 14px;min-height:44px;font-size:15px;color:inherit;background:#031b2acc;margin-top:14px;overflow-wrap:anywhere';document.getElementById('recent-k').append(a)}
+</script><footer style="margin-top:20px;color:#fff9eb;font:14px/1.5 Arial,sans-serif"><span class="credit">Idealizador · <b>João Paulo Gonçalves Coelho</b></span></footer>
 </section>
 </main>
 </body></html>

@@ -1,0 +1,6 @@
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #1661a5;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.am-back{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+:where(button,a,summary,select){touch-action:manipulation}
+:where(input,select,textarea){max-width:100%;min-width:0}
+@media(max-width:760px){body input[type=search],body select,body textarea{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html,body,body *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

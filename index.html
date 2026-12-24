@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f6f3ea">
 <meta name="description" content="Guias ilustrados para estudar religiões e tradições culturais no seu ritmo, com histórias, mapas e perguntas para refletir.">
-<title>Acervo em Mapas · Guias ilustrados</title>
+<title>Acervo em Mapas · Guias ilustrados</title><link rel="stylesheet" href="acervo.css?v=8"><script src="acervo.js?v=8"></script>
 <link rel="preload" href="gravuras.png" as="image">
 <style>
 @font-face{font-family:Lora;src:url(kardec/letras/Lora_400Regular.ttf);font-display:swap}
@@ -62,7 +62,19 @@ h2,nav:has(a:nth-child(3)) h2{font-size:clamp(28px,8.2vw,38px);margin:7px 0 8px}
 a{border-radius:16px}}
 @media(prefers-reduced-motion:reduce){*,*:before{transition:none!important;transform:none!important}}
 .lookup{width:100%;max-width:660px;align-self:center}.bar{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid #adafa2;border-radius:28px;padding:0 19px;color:#49564c}.bar:focus-within{outline:2px solid #215347;outline-offset:3px}.bar input{flex:1;padding:14px 0;background:none;font:inherit;color:var(--ink);border:0;min-width:0;outline:none}.bar input::placeholder{color:#62655e}.bar input::-webkit-search-cancel-button{display:none}.bar button{background:none;color:#215347;border:0;text-decoration:underline;font:inherit;cursor:pointer;min-height:44px}#notice{margin:18px 0;color:#494b45;font-size:15px}#hits a{background:transparent;padding:14px 0;border-radius:0;box-shadow:none;border-top:1px solid var(--rule);gap:4px;transform:none}#hits a:hover{text-decoration:underline}#hits h2{font-size:24px;margin:24px 0 4px;letter-spacing:-.025em}#hits small{letter-spacing:.04em}#hits a span{font-size:14px;color:var(--secondary)}main:has(#found:not([hidden])){justify-content:flex-start}main{gap:clamp(22px,3.4svh,40px)}@media(min-width:761px) and (max-width:1060px){nav:has(a:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}nav:has(a:nth-child(3)) .copy{--inset:15px}nav:has(a:nth-child(3)) h2{font-size:clamp(21px,2.7vw,28px)}.copy p,.enter{font-size:14px}}
-#hits button{font:inherit;color:#215347;background:none;border:0;text-decoration:underline;cursor:pointer;padding:12px 0}#hits a strong{font-weight:400}#hits small{color:#525c50}</style>
+#hits button{font:inherit;color:#215347;background:none;border:0;text-decoration:underline;cursor:pointer;padding:12px 0}#hits a strong{font-weight:400}#hits small{color:#525c50}#scopes{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 0}
+#scopes button,#recent button{font:600 14px/1.4 Inter,sans-serif;cursor:pointer;background:none;border:1px solid #b2b7aa;border-radius:24px;padding:9px 14px;min-height:44px;color:var(--ink)}
+#scopes [aria-pressed=true]{background:#1d5147;color:white;border-color:#1d5147}
+#hits button{min-height:44px}#hits a{scroll-margin-top:24px}#hits a strong{font-size:17px;font-weight:600}#hits a:hover{transform:none}
+#recent{border-top:1px solid var(--rule);padding-top:18px}
+#recent .recent-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+#recent h2{font-size:23px;letter-spacing:-.02em;margin:0}#recent button{border:0;text-decoration:underline;text-underline-offset:3px;padding:6px}
+#resume-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px}
+#recent a{padding:15px 20px;font-size:15px;border-radius:14px;gap:6px;overflow-wrap:anywhere}
+#recent a small{color:#215347;letter-spacing:.05em}#recent p{margin:9px 0 0;font-size:13px;color:#565b50}
+main:has(#found:not([hidden])) #recent{display:none}
+@media(max-width:520px){#scopes button{font-size:13px;padding:7px 10px}.bar{gap:7px;padding:0 13px}#hits a{border-radius:0}.lookup{min-width:0}}
+</style>
 </head>
 <body>
 <main>
@@ -75,9 +87,9 @@ a{border-radius:16px}}
 </header>
 <section class="lookup" aria-label="Busca em todo o acervo">
 <div class="bar"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="q" type="search" placeholder="Buscar nos três guias" aria-label="Buscar nos três guias" autocomplete="off"><button id="clear" hidden>Limpar</button></div>
-<div id="found" hidden><p id="notice" role="status"></p><div id="hits"></div></div>
+<div id="found" hidden><div id="scopes" role="group" aria-label="Filtrar por guia"></div><p id="notice" role="status"></p><div id="hits"></div></div>
 </section>
-<script src="busca.js?v=7" defer></script>
+<script src="busca.js?v=8" defer></script>
 <nav aria-label="Guias ilustrados">
 <a class="kardec" href="kardec/" aria-labelledby="k" aria-describedby="kd">
 <div class="cover" aria-hidden="true"></div>
@@ -92,7 +104,7 @@ a{border-radius:16px}}
 <div class="copy">
 <small>Guia 02</small>
 <h2 id="m">Matrizes Africanas</h2>
-<p id="md">Conheça os orixás, os terreiros e as festas das tradições afro-brasileiras na edição essencial ou na ampliada.</p>
+<p id="md">Conheça os orixás, os terreiros e as festas das tradições afro-brasileiras em 308 leituras.</p>
 <div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
 </div></a>
 <a class="budismo" href="budismo/" aria-labelledby="b" aria-describedby="bd">
@@ -104,6 +116,7 @@ a{border-radius:16px}}
 <div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
 </div></a>
 </nav>
+<section id="recent" hidden aria-label="Últimas leituras"><div class="recent-head"><h2>Continue lendo</h2><button id="forget">Limpar recentes</button></div><div id="resume-list"></div><p>Somente neste navegador. Limpar a lista mantém seus favoritos e seu progresso.</p></section>
 <footer style="text-align:center;font-size:14px;line-height:1.6">Idealizador do Acervo em Mapas · <strong>João Paulo Gonçalves Coelho</strong></footer>
 </main>
 </body>

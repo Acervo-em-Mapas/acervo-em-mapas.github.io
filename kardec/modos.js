@@ -22,7 +22,7 @@ const modos=(()=>{
  </div></div>`
  const toggle=head.querySelector('.menuBtn'),panel=head.querySelector('#painel'),target=head.querySelector('[data-view="'+other+'"]')
  function close(){panel.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.textContent='Menu'}
- toggle.onclick=()=>{if(!panel.hidden)return close();panel.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.textContent='Fechar'}
+ toggle.onclick=()=>{if(!panel.hidden)return close();panel.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.textContent='Fechar';panel.querySelector('a,button')?.focus()}
  document.addEventListener('click',e=>{if(!head.contains(e.target)||e.target.closest('a,#nav button'))close()})
  document.addEventListener('focusin',e=>{if(!panel.contains(e.target)&&e.target!==toggle)close()})
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){close();toggle.focus()}})
