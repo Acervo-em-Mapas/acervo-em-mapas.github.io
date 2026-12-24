@@ -12,7 +12,7 @@ const modos=(()=>{
  if(back?.route!==route())back=null
  let mounted=false
  head.innerHTML=`<div class="mast">
- <a class="brand" href="./" aria-label="Espiritismo · início do guia">Espiritismo</a>
+ <div class="origins"><a href="../" aria-label="Voltar ao Acervo em Mapas">← Acervo</a><a class="brand" href="./" aria-label="Espiritismo · escolher forma de leitura">Espiritismo</a></div>
  <nav class="modes" aria-label="Formas de leitura">${['mapas','historias'].map(id=>`<a data-view="${id}" ${id===key?'aria-current="page"':''} href="${paths[id]}">${id==='mapas'?'Mapas':'Histórias'}</a>`).join('')}</nav>
  <button class="menuBtn" aria-controls="painel" aria-expanded="false">Menu</button>
  <div id="painel" hidden>

@@ -36,3 +36,36 @@ footer.wrap{position:relative;padding-top:40px}footer:before{position:absolute;t
 .bar{gap:14px}.bar .brand{white-space:nowrap;font-size:23px;gap:6px}.bar nav{gap:14px;flex-wrap:wrap}.bar nav a,.back,.tools button,.ctrl a{min-height:44px;display:inline-flex;align-items:center}.bar .pdf{white-space:nowrap}.am-back{margin-right:18px}.links{flex-wrap:wrap}.links .btn{overflow-wrap:anywhere}.filters>*{min-width:0}.line .back{flex:1}.reader .line{flex-wrap:nowrap}.list a>div,.pager a{min-width:0;overflow-wrap:anywhere}
 @media(max-width:1030px){.bar{flex-wrap:wrap;padding:12px 0 0;gap:4px}.bar nav{order:3;width:100%;justify-content:space-between;gap:5px;font-size:14px}.bar .pdf{font-size:13px;padding:10px}.bar .brand svg{width:20px}.bar .brand{font-size:20px}.tools{margin-top:0}}
 @media(max-width:640px){.bar nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;text-align:center}.bar nav a{justify-content:center}.filters{display:grid;grid-template-columns:1fr;gap:10px}.filters select,.filters input{width:100%}.reader .line{gap:6px}.reader .tools button{min-width:44px}.reader .top h1{font-size:clamp(32px,9vw,44px)}.hero .links{justify-content:center}.hero .copy .credit{font-size:13px}.ctrl button{min-height:44px}.other a,.sources a{min-height:44px}.hero .copy .eye{display:block;font-size:11px;margin-bottom:18px}}
+
+.bar .brand{font:700 15px/1.4 I,Arial,sans-serif;min-height:44px}
+.hero .resume{margin:10px 0 0;overflow-wrap:anywhere}
+header.reading{position:sticky;top:0;z-index:10}
+header.reading .bar{min-height:52px;padding-block:4px}
+header.reading:after{height:5px}
+header.reading .bar nav{width:auto;order:0}
+header.reading nav a:not(:first-child):not([href="#indice"]),header.reading .pdf{display:none}
+@media(max-width:760px){
+ .bar{padding-top:5px}.bar .brand{font-size:14px}.bar .pdf{min-height:44px;display:flex;align-items:center}
+ .bar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+ .bar nav a{justify-content:center;text-align:center;line-height:1.25;font-size:13px}
+ header.reading .bar nav{display:flex}
+ .hero .am-paths{margin:auto}.hero .resume{width:100%;justify-content:center}
+ .gal,.pager,.odnav,.options{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+ .pager a,.gal a,main .pdf,.asset,.odnav a,.options button{display:block;max-width:none;width:100%;text-align:center;min-height:46px;overflow-wrap:anywhere}
+ .pager a,.odnav a{padding:10px;border:1px solid #ba9589;border-radius:6px}
+ .pager a:last-child{text-align:center}
+ .ctrl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .ctrl>*{min-width:0;overflow-wrap:anywhere}
+ .ctrl button,.ctrl select,.ctrl a{width:100%;min-height:46px;text-align:center;justify-content:center}
+ .ctrl a,.ctrl small,#speak,.ctrl label{grid-column:1/-1;text-align:center}
+ .reader .line .back{line-height:1.35}.reader .tools{gap:5px}.reader .tools button{margin:0}
+ .filters input,.filters select{min-height:46px}
+}
+@media(max-width:500px){header.reading nav a[href="#indice"]{display:none}.bar .pdf{font-size:12px;padding-inline:7px}}
+@media(max-width:365px){.bar>.pdf{width:100%;justify-content:center}.bar .brand{font-size:13px}}
+@media(max-height:440px){header.reading{position:static}}
+
+.bar .brand{text-transform:none}
+header a:focus-visible{outline-color:#ffc03b}
+@media(min-width:761px) and (max-width:1170px){.bar{flex-wrap:wrap;gap:6px;padding:6px 0}.bar nav{order:3;width:100%}}
+@media(max-width:760px){.bar .pdf{min-height:44px}.bar .brand{letter-spacing:0}.ctrl small{justify-self:center}}
