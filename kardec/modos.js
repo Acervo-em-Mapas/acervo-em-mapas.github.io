@@ -12,13 +12,13 @@ const modos=(()=>{
  if(back?.route!==route())back=null
  let mounted=false
  head.innerHTML=`<div class="mast">
- <a class="brand" href="./" aria-label="Kardec · escolher uma trilha">Kardec <i>em ${key==='mapas'?'mapas':'histórias'}</i></a>
- <nav class="modes" aria-label="Experiência">${['mapas','historias'].map(id=>`<a data-view="${id}" ${id===key?'aria-current="page"':''} href="${paths[id]}">${id==='mapas'?'Mapas':'Histórias'}</a>`).join('')}</nav>
+ <a class="brand" href="./" aria-label="Espiritismo · início do guia">Espiritismo</a>
+ <nav class="modes" aria-label="Formas de leitura">${['mapas','historias'].map(id=>`<a data-view="${id}" ${id===key?'aria-current="page"':''} href="${paths[id]}">${id==='mapas'?'Mapas':'Histórias'}</a>`).join('')}</nav>
  <button class="menuBtn" aria-controls="painel" aria-expanded="false">Menu</button>
  <div id="painel" hidden>
- <nav id="nav" aria-label="Navegação de ${key}">${story?'<a href="#inicio">Capa</a><a href="#sumario">Sumário</a>':''}</nav>
- <div class="opts"><span>Texto</span><button id="smaller" aria-label="Diminuir texto">A−</button><button id="larger" aria-label="Aumentar texto">A+</button><button id="night" aria-pressed="false">Noturno</button></div>
- <a class="pdf" href="Kardec-em-${key}.pdf" download>Baixar PDF de ${story?'Histórias':'Mapas'}</a>
+ <nav id="nav" aria-label="Navegação de ${key}">${story?'<a href="#inicio">Início das histórias</a><a href="#sumario">Índice de histórias</a>':''}</nav>
+ <div class="opts"><span>Texto</span><button id="smaller" aria-label="Diminuir texto">A−</button><button id="larger" aria-label="Aumentar texto">A+</button><button id="night" aria-pressed="false">Modo escuro</button></div>
+ <a href="../">← Acervo em Mapas</a><a class="pdf" href="Kardec-em-${key}.pdf" download>Baixar PDF de ${story?'Histórias':'Mapas'}</a>
  </div></div>`
  const toggle=head.querySelector('.menuBtn'),panel=head.querySelector('#painel'),target=head.querySelector('[data-view="'+other+'"]')
  function close(){panel.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.textContent='Menu'}
@@ -70,6 +70,6 @@ const modos=(()=>{
  const initial=scrollY
  document.fonts.ready.then(()=>{if(route()===b.route&&initial===scrollY)place()})
  }
- const guide=`<div class="guide" role="region" aria-label="Como usar esta trilha"><div><a href="./">Escolher trilha</a><h2>${story?'Leitura em histórias':'Estudo com mapas'}</h2></div><p>${story?'Entre na cena e faça uma pausa nas perguntas antes de seguir. Ao final, abra “Para aprofundar” para consultar os mapas e as fontes.':'Comece pelo prólogo e siga um capítulo por dia, no seu ritmo. Explore os mapas e tente resolver o caso antes de conferir o comentário.'}</p></div>`
+ const guide=`<div class="guide" role="region" aria-label="Como usar este guia"><div><a href="./">Início do guia</a><h2>${story?'Leitura em histórias':'Mapas de ideias'}</h2></div><p>${story?'As sete histórias são fictícias. No fim de cada uma, abra “Para aprofundar” para consultar os mapas de ideias e as fontes.':'Cada mapa responde a uma pergunta e liga três ideias. Siga o plano de 30 dias ou escolha um tema em Menu → Buscar mapas.'}</p></div>`
  return {guide,restore,filters:read('filter',{})}
 })()

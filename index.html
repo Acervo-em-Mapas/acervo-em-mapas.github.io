@@ -61,7 +61,8 @@ h2,nav:has(a:nth-child(3)) h2{font-size:clamp(28px,8.2vw,38px);margin:7px 0 8px}
 .copy p{font-size:15px;margin-bottom:16px}.enter{font-size:14px;padding-top:12px}.enter svg{width:34px;height:34px;padding:7px}
 a{border-radius:16px}}
 @media(prefers-reduced-motion:reduce){*,*:before{transition:none!important;transform:none!important}}
-</style>
+.lookup{width:100%;max-width:660px;align-self:center}.bar{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid #adafa2;border-radius:28px;padding:0 19px;color:#49564c}.bar:focus-within{outline:2px solid #215347;outline-offset:3px}.bar input{flex:1;padding:14px 0;background:none;font:inherit;color:var(--ink);border:0;min-width:0;outline:none}.bar input::placeholder{color:#62655e}.bar input::-webkit-search-cancel-button{display:none}.bar button{background:none;color:#215347;border:0;text-decoration:underline;font:inherit;cursor:pointer;min-height:44px}#notice{margin:18px 0;color:#494b45;font-size:15px}#hits a{background:transparent;padding:14px 0;border-radius:0;box-shadow:none;border-top:1px solid var(--rule);gap:4px;transform:none}#hits a:hover{text-decoration:underline}#hits h2{font-size:24px;margin:24px 0 4px;letter-spacing:-.025em}#hits small{letter-spacing:.04em}#hits a span{font-size:14px;color:var(--secondary)}main:has(#found:not([hidden])){justify-content:flex-start}main{gap:clamp(22px,3.4svh,40px)}@media(min-width:761px) and (max-width:1060px){nav:has(a:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}nav:has(a:nth-child(3)) .copy{--inset:15px}nav:has(a:nth-child(3)) h2{font-size:clamp(21px,2.7vw,28px)}.copy p,.enter{font-size:14px}}
+#hits button{font:inherit;color:#215347;background:none;border:0;text-decoration:underline;cursor:pointer;padding:12px 0}#hits a strong{font-weight:400}#hits small{color:#525c50}</style>
 </head>
 <body>
 <main>
@@ -70,31 +71,36 @@ a{border-radius:16px}}
 <svg viewBox="0 0 76 50"><path fill="#21548c" d="M1 14q20 2 35 28Q20 33 1 34Z"/><path fill="#408775" d="M12 4q21 8 24 35Q27 21 12 13Z"/><path fill="#ce4928" d="M75 14Q55 16 40 42q16-9 35-8Z"/><path fill="#e59722" d="M64 4Q43 12 40 39q9-18 24-26Z"/><path fill="none" stroke="currentColor" stroke-width="2.5" d="M1 39q20-1 37 8 17-9 37-8"/></svg>
 </div>
 <h1>Acervo <i>em Mapas</i></h1>
-<p>Escolha um guia ilustrado para conhecer diferentes religiões e tradições culturais.</p>
+<p>Escolha uma tradição para começar ou procure um assunto nos três guias.</p>
 </header>
+<section class="lookup" aria-label="Busca em todo o acervo">
+<div class="bar"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="q" type="search" placeholder="Buscar nos três guias" aria-label="Buscar nos três guias" autocomplete="off"><button id="clear" hidden>Limpar</button></div>
+<div id="found" hidden><p id="notice" role="status"></p><div id="hits"></div></div>
+</section>
+<script src="busca.js" defer></script>
 <nav aria-label="Guias ilustrados">
 <a class="kardec" href="kardec/" aria-labelledby="k" aria-describedby="kd">
 <div class="cover" aria-hidden="true"></div>
 <div class="copy">
-<small><span>Guia 01</span> Espiritismo</small>
-<h2 id="k">Allan Kardec</h2>
-<p id="kd">Explore as cinco obras de Kardec em 200 mapas ou comece por sete histórias inspiradas no cotidiano.</p>
+<small>Guia 01</small>
+<h2 id="k">Espiritismo</h2>
+<p id="kd">Explore as cinco obras de Allan Kardec em 200 mapas de ideias e sete histórias do cotidiano.</p>
 <div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
 </div></a>
 <a class="matrizes" href="matrizes/" aria-labelledby="m" aria-describedby="md">
 <div class="cover" aria-hidden="true"></div>
 <div class="copy">
-<small><span>Guia 02</span> Cultura e religião</small>
+<small>Guia 02</small>
 <h2 id="m">Matrizes africanas</h2>
-<p id="md">Conheça os orixás, os ritos e os lugares que guardam a memória das tradições afro-brasileiras em 100 leituras.</p>
+<p id="md">Conheça os orixás, os terreiros e as festas das tradições afro-brasileiras em 100 leituras.</p>
 <div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
 </div></a>
 <a class="budismo" href="budismo/" aria-labelledby="b" aria-describedby="bd">
 <div class="cover" aria-hidden="true"></div>
 <div class="copy">
-<small><span>Guia 03</span> Budismo</small>
-<h2 id="b">Caminhos do despertar</h2>
-<p id="bd">Descubra a história de Buda, os símbolos e as práticas budistas em 154 leituras ilustradas.</p>
+<small>Guia 03</small>
+<h2 id="b">Budismo</h2>
+<p id="bd">Descubra a vida de Buda, os ensinamentos e as práticas de diferentes escolas em 154 leituras.</p>
 <div class="enter" aria-hidden="true">Abrir guia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
 </div></a>
 </nav>

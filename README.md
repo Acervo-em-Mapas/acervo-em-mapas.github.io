@@ -2,9 +2,11 @@
 
 Guias ilustrados para estudar religiões e tradições culturais.
 
-- **Allan Kardec** reúne 200 mapas e sete histórias sobre as cinco obras fundamentais do Espiritismo.
+- **Espiritismo** reúne 200 mapas de ideias, 124 verbetes, 30 casos práticos e sete histórias sobre as cinco obras fundamentais do Espiritismo.
 - **Matrizes africanas** reúne 100 leituras sobre cultura, memória e tradições afro-brasileiras.
-- **Budismo · Caminhos do despertar** reúne 154 leituras em 14 volumes, atlas ilustrado, roteiro de 30 dias e livro em PDF.
+- **Budismo · Caminhos do despertar** reúne 154 leituras em 14 temas, índice com busca, roteiro de 30 dias e livro em PDF.
+
+A busca compartilhada em `busca.js` consulta os dados dos três guias sob demanda. Os blocos JSON `historias-data` e `budismo-data` também alimentam as respectivas páginas de leitura.
 
 A página inicial fica em `index.html`. Os guias, as fontes, as imagens e os PDFs estão nas pastas `kardec/`, `matrizes/` e `budismo/`.
 
