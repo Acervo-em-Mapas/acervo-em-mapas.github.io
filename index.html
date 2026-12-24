@@ -29,8 +29,14 @@ nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 nav:has(a:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
 a{color:inherit;text-decoration:none;background:var(--card);display:flex;flex-direction:column;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px #30241020,0 8px 22px -12px #49381726;transition:box-shadow .25s,transform .25s;--accent:#303533}
 .kardec{--accent:#12478c;--art:url(kardec/farol.png);--position:50%}
-.matrizes{--accent:#912d20;--art:url(matrizes/art/1.png);--position:24%}
-.matrizes .cover{background:#fff6e7}
+.matrizes{--accent:#912d20;--art:url(matrizes/art/1.png);--position:6%}
+.matrizes .cover{
+ background:
+ radial-gradient(circle at 50% 65%,transparent 0 65%,#84201322 100%),
+ repeating-conic-gradient(from 0deg at 50% 65%,#ffcf6440 0 5deg,transparent 5deg 12deg),
+ linear-gradient(#ffbd49,#ef7628 65%,#b7381f)
+}
+.matrizes .cover:before{background-size:68% auto}
 .budismo{--accent:#215347;--art:url(budismo/18.webp);--position:57%}
 .budismo .cover{background:#e3d6b5}
 .cover{aspect-ratio:2.025;overflow:hidden;background:var(--accent)}
