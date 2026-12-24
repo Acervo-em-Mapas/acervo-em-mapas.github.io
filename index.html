@@ -6,7 +6,8 @@
 <meta name="theme-color" content="#f6f3ea">
 <meta name="description" content="Guias ilustrados para estudar religiões e tradições culturais no seu ritmo, com histórias, mapas e perguntas para refletir.">
 <title>Acervo em Mapas · Guias ilustrados</title><link rel="stylesheet" href="acervo.css?v=8"><script src="acervo.js?v=8"></script>
-<link rel="preload" href="gravuras.png" as="image">
+<link rel="preload" href="kardec/farol.png" as="image">
+<link rel="preload" href="matrizes/art/1.png" as="image">
 <style>
 @font-face{font-family:Lora;src:url(kardec/letras/Lora_400Regular.ttf);font-display:swap}
 @font-face{font-family:Lora;src:url(kardec/letras/Lora_400Regular_Italic.ttf);font-style:italic;font-display:swap}
@@ -27,8 +28,9 @@ header p{font-size:clamp(16px,1.32vw,19px);color:var(--secondary);text-wrap:bala
 nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 nav:has(a:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
 a{color:inherit;text-decoration:none;background:var(--card);display:flex;flex-direction:column;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px #30241020,0 8px 22px -12px #49381726;transition:box-shadow .25s,transform .25s;--accent:#303533}
-.kardec{--accent:#12478c;--art:url(gravuras.png);--position:top}
-.matrizes{--accent:#912d20;--art:url(gravuras.png);--position:bottom}
+.kardec{--accent:#12478c;--art:url(kardec/farol.png);--position:50%}
+.matrizes{--accent:#912d20;--art:url(matrizes/art/1.png);--position:24%}
+.matrizes .cover{background:#fff6e7}
 .budismo{--accent:#215347;--art:url(budismo/18.webp);--position:57%}
 .budismo .cover{background:#e3d6b5}
 .cover{aspect-ratio:2.025;overflow:hidden;background:var(--accent)}
