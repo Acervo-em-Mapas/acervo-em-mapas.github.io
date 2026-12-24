@@ -3,7 +3,7 @@
  const field = document.querySelector('#q'), clear = document.querySelector('#clear');
  const panel = document.querySelector('#found'), results = document.querySelector('#hits');
  const notice = document.querySelector('#notice'), guides = document.querySelector('nav');
- const names = ['Espiritismo', 'Matrizes africanas', 'Budismo'];
+ const names = ['Espiritismo', 'Matrizes Africanas', 'Budismo'];
  const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
   .replace(/[^a-z0-9]+/g,' ').trim();
  async function source(url,id){
